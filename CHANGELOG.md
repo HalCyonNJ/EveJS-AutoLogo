@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.1.5 - 2026-11-29
+
+**Compatibility only: re-checked against EveJS 261126.2.**
+
+- Every server file the mod touches still has the shape it relies on in
+  261126.2: `allianceImageStore.js` (`storeAllianceLogo`,
+  `listAllianceLogoPaths`), `_secondary/image/imageRequestResolver.js` (still a
+  synchronous `resolveImageRequest`), `edge/image/imageEdgeRuntime.js` and
+  `edge/image/imageEdgeProcess.worker.js` (the worker still receives the server
+  preload through `fork`'s inherited execArgv, and still destructures the
+  resolver after it), and `services/_shared/orderedProcessClient.js`.
+- The alliance and corporation files published under 261115.2 are still served
+  unchanged; the suite is 14/14.
+- `compatibility.evejsVersions` now also lists `261126.2`.
+- No code change, no server source edit.
+
 ## 1.1.4 - 2026-11-17
 
 **Third-party launcher support: update-safe logo folder and GitHub updates.**
