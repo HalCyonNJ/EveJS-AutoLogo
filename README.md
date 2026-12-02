@@ -79,7 +79,7 @@ resolver. Alliance logos use the vendor's existing file-backed store.
 ## Boot line
 
 ```
-[autoLogo] v1.1.5 active - <logo folder> -> <published folder>
+[autoLogo] v1.1.6 active - <logo folder> -> <published folder>
 
 ```
 

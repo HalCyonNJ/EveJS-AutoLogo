@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.6 - 2026-12-02
+
+**Compatibility only: re-checked against EveJS 261130.2.**
+
+- Every server file the mod touches is byte-identical between 261126.2 and
+  261130.2: `allianceImageStore.js`, `_secondary/image/imageRequestResolver.js`,
+  `edge/image/imageEdgeRuntime.js`, `edge/image/imageEdgeProcess.worker.js`,
+  `services/_shared/orderedProcessClient.js` and `gameStore/storeRoot.js` (same
+  SHA-256), so the in-memory resolver wrapper, the image-edge fork inheritance
+  and the alliance store calls work unchanged.
+- The alliance and corporation files published under 261126.2 are still served
+  unchanged; the suite is 14/14.
+- `compatibility.evejsVersions` now also lists `261130.2`.
+- No code change, no server source edit.
+
 ## 1.1.5 - 2026-11-29
 
 **Compatibility only: re-checked against EveJS 261126.2.**
