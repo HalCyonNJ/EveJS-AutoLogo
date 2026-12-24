@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.7 - 2026-12-24
+
+**Compatibility only: re-checked against EveJS 261223.2.**
+
+- All six server files the mod touches are identical in content between
+  261130.2 and 261223.2. The upstream release only converted four of them from
+  CRLF to LF (`allianceImageStore.js`, `_secondary/image/imageRequestResolver.js`,
+  `services/_shared/orderedProcessClient.js`, `gameStore/storeRoot.js`);
+  `edge/image/imageEdgeRuntime.js` and `edge/image/imageEdgeProcess.worker.js`
+  are byte-identical. The in-memory resolver wrapper, the alliance store calls
+  and the image-edge fork inheritance therefore work unchanged; the suite is
+  14/14 and already-published logos stay untouched.
+- `compatibility.evejsVersions` now also lists `261223.2`.
+- No code change, no server source edit.
+
 ## 1.1.6 - 2026-12-02
 
 **Compatibility only: re-checked against EveJS 261130.2.**
