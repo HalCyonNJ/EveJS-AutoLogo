@@ -26,3 +26,6 @@ Rules
   does not show up, clear the client image cache (%LOCALAPPDATA%\CCP\EVE\...).
 
 To remove a logo, delete its image file; the next scan removes both published copies.
+
+Scope: the image-service logo paths only (ship emblems, alliance UI logos).
+The ordinary corporation logo in the game UI is composed locally by the client and is not changed by autoLogo.

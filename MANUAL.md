@@ -1,5 +1,7 @@
 # autoLogo - manual
 
+Scope: this mod serves the image-service logo paths (ship emblems and alliance UI logos). The ordinary corporation logo in the game UI is composed locally by the client's `CorpIcon` from shape/colour fields and is **not** changed by autoLogo.
+
 ## Images
 
 Put one image per entity into `mods/autoLogo/logo/`:

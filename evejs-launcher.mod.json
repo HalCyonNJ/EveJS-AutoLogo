@@ -2,8 +2,8 @@
   "schemaVersion": 3,
   "id": "autoLogo",
   "displayName": "Auto Logo",
-  "version": "1.1.7",
-  "description": "Publishes alliance and corporation logos from one folder: drop <id>.png, .jpg or .jpeg (max 1280x1280) into mods/autoLogo/logo. Alliance and corporation ids never collide, so one folder serves both; there are no commands: add, overwrite or delete the image file.",
+  "version": "261223.2.0",
+  "description": "Publishes alliance and corporation logo images from one folder: drop <id>.png, .jpg or .jpeg (max 1280x1280) into mods/autoLogo/logo. Covers the image-service paths (ship emblems, alliance UI logos, Corporation/Alliance image URLs); the ordinary corporation logo drawn in the game UI is composed client-side and is not changed. Alliance and corporation ids never collide; there are no commands: add, overwrite or delete the image file.",
   "kind": "loader",
   "supportedBackends": [
     "native",
@@ -15,12 +15,6 @@
   "restart": "game_server",
   "compatibility": {
     "evejsVersions": [
-      "261018.1",
-      "261028.1",
-      "261108.1",
-      "261115.2",
-      "261126.2",
-      "261130.2",
       "261223.2"
     ]
   },

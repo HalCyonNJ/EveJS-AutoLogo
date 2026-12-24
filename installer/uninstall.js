@@ -8,9 +8,9 @@
  * `--purge-logos` is given, so a reinstall does not lose them.
  *
  * Usage:
- *   node uninstall.js --server "D:\eve\v261018.1"
- *   node uninstall.js --server "D:\eve\v261018.1" --dry-run
- *   node uninstall.js --server "D:\eve\v261018.1" --purge-logos
+ *   node uninstall.js --server "D:\eve\v261223.2"
+ *   node uninstall.js --server "D:\eve\v261223.2" --dry-run
+ *   node uninstall.js --server "D:\eve\v261223.2" --purge-logos
  */
 
 const fs = require("node:fs");

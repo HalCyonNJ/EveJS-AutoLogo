@@ -1,5 +1,7 @@
 # How autoLogo works
 
+**Scope:** the image service only. Ship emblems and alliance UI logos can be customised; the ordinary corporation logo in the game UI is drawn locally by the client's `CorpIcon` from the corporation's shape/colour fields and is not affected by this mod.
+
 One loader for two image kinds. Alliance ids and corporation ids live in separate
 ranges and never collide, so one `logo/<id>.png|jpg|jpeg` folder can hold both;
 every source is published to both image paths and the request path decides which
@@ -31,10 +33,9 @@ padding). The rendered PNGs are written to:
   `allianceImageStore.storeAllianceLogo` (one call per size);
 * `EVEJS_DATA_ROOT/corporation-logo/<id>_<size>.png` for the corporation side.
 
-The copy nothing requests is inert. The command layer reads `alliances` and
-`corporations` from the gameStore **at command time** and uses the sets to
-classify ids, warn about ids that are neither, and refuse a `delete` on the wrong
-kind.
+The copy nothing requests is inert. The scanner reads `alliances` and
+`corporations` from the gameStore when it sweeps: it classifies ids against those
+tables and warns about ids that are neither.
 
 ## 3. Serving corporations
 

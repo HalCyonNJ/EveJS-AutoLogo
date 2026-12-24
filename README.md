@@ -4,6 +4,8 @@ One mod for both customisable entity logos: **alliances** and **corporations**.
 Drop an image named after the entity id into one folder - alliance ids and
 corporation ids never collide, so a single folder serves both.
 
+**Scope:** autoLogo customises the **image-service** logos — ship emblems that fetch `/Corporation/<id>_<size>.png`, and alliance logos in the UI (`/Alliance/<id>_<size>.png`). It does **not** change the ordinary corporation logo drawn in the game UI: the EVE client's `CorpIcon` composes that locally from the corporation's shape and colour fields and never requests an image for it. No client patch is shipped.
+
 ```
 _local/autoLogo/logo/99000001.png     (alliance)
 _local/autoLogo/logo/98000001.jpg     (corporation)
@@ -79,7 +81,7 @@ resolver. Alliance logos use the vendor's existing file-backed store.
 ## Boot line
 
 ```
-[autoLogo] v1.1.7 active - <logo folder> -> <published folder>
+[autoLogo] v261223.2.0 active - <logo folder> -> <published folder>
 
 ```
 

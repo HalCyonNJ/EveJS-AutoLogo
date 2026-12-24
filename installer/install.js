@@ -16,11 +16,11 @@
  * makes a dropped image visible without rebuilding the image.
  *
  * Usage:
- *   node install.js --server "D:\eve\v261018.1"
- *   node install.js --server "D:\eve\v261018.1" --dry-run
- *   node install.js --server "D:\eve\v261018.1" --docker-only
- *   node install.js --server "D:\eve\v261018.1" --native-only
- *   node install.js --status --server "D:\eve\v261018.1"
+ *   node install.js --server "D:\eve\v261223.2"
+ *   node install.js --server "D:\eve\v261223.2" --dry-run
+ *   node install.js --server "D:\eve\v261223.2" --docker-only
+ *   node install.js --server "D:\eve\v261223.2" --native-only
+ *   node install.js --status --server "D:\eve\v261223.2"
  */
 
 const fs = require("node:fs");
@@ -294,7 +294,7 @@ function main(argv) {
     }
     out(`  Logos      : drop <id>.png|jpg|jpeg into ${path.join(serverRoot, "mods", MOD_NAME, "logo")} (alliance or corporation id)`);
     
-    out("  Confirm a boot line: [autoLogo] v1.1.7 active");
+    out("  Confirm a boot line: [autoLogo] v261223.2.0 active");
   } else {
     out("");
     out("  (dry run: nothing was written)");

@@ -19,7 +19,7 @@ node install.js --status --server "D:\path\to\EveJS"
 | Docker | `compose.yaml` | `- ./mods/autoLogo/logo:/app/mods/autoLogo/logo` (writable: deleting the image file removes the published copies) |
 | Native | `StartServer.bat` | a guarded block that appends `--require=.../loader.js` to `NODE_OPTIONS` |
 
-Every file that changes is copied into `_autologobackup\<timestamp>\` first. The
+Every file that changes is copied into `_autologo-backup\<timestamp>\` first. The
 logo images are never touched by an install: the mod's own files are replaced,
 `logo/` is kept.
 
@@ -33,7 +33,7 @@ docker compose build init
 docker compose up -d --no-deps server
 ```
 
-Confirm the boot line `[autoLogo] v1.1.0 active - /app/mods/autoLogo/logo`.
+Confirm the boot line `[autoLogo] v261223.2.0 active - /app/mods/autoLogo/logo`.
 
 ## Uninstall
 
